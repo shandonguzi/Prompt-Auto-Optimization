@@ -1,0 +1,14 @@
+2026-03-11 15:25:37,404 | INFO | Loading dataset
+2026-03-11 15:25:37,404 | INFO | Dataset loaded: 10 rows
+2026-03-11 15:25:37,404 | INFO | Data split strategy=none train=10 valid=10 test=10
+2026-03-11 15:25:37,404 | INFO | Loading prompts
+2026-03-11 15:25:37,406 | INFO | Prompts loaded: target=target_prompt(v0) judge=judge_score_prompt(v0) error=error_summary_prompt(v0) improve=improve_prompt(v0)
+2026-03-11 15:25:37,406 | INFO | Loading models
+2026-03-11 15:25:37,409 | INFO | Initial prompt version saved: v0
+2026-03-11 15:25:37,409 | INFO | Iteration 1/2 [########--------] 1/2 (50.0%)
+2026-03-11 15:25:37,409 | INFO | Stage 1/6 Predicting on 10 validation cases
+2026-03-11 15:25:37,409 | INFO | Predictor: start inference for 10 cases
+2026-03-11 15:25:43,177 | INFO | Predictor: [##----------------------] 1/10 (10.0%) case=1
+2026-03-11 15:25:56,142 | INFO | Predictor: [####--------------------] 2/10 (20.0%) case=2
+2026-03-11 15:26:09,558 | INFO | Predictor: [#######-----------------] 3/10 (30.0%) case=3
+2026-03-11 15:26:16,245 | INFO | Predictor: [#########---------------] 4/10 (40.0%) case=4

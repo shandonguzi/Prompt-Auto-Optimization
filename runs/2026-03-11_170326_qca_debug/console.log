@@ -1,0 +1,27 @@
+2026-03-11 17:03:26,016 | INFO | Loading dataset
+2026-03-11 17:03:26,826 | INFO | Dataset loaded: 10 rows
+2026-03-11 17:03:26,826 | INFO | Data split strategy=none train=10 valid=10 test=10
+2026-03-11 17:03:26,826 | INFO | Loading prompts
+2026-03-11 17:03:26,828 | INFO | Prompts loaded: target=target_prompt(v0) judge=judge_score_prompt(v0) error=error_summary_prompt(v0) improve=improve_prompt(v0)
+2026-03-11 17:03:26,828 | INFO | Loading models
+2026-03-11 17:03:26,839 | INFO | Initial prompt version saved: v0
+2026-03-11 17:03:26,840 | INFO | Iteration 1/2 [########--------] 1/2 (50.0%)
+2026-03-11 17:03:26,840 | INFO | Stage 1/6 Predicting on 10 validation cases
+2026-03-11 17:03:26,840 | INFO | Predictor: start inference for 10 cases
+2026-03-11 17:03:38,720 | INFO | Predictor: [##----------------------] 1/10 (10.0%) case=1
+2026-03-11 17:03:40,866 | INFO | Predictor: [####--------------------] 2/10 (20.0%) case=2
+2026-03-11 17:03:42,856 | INFO | Predictor: [#######-----------------] 3/10 (30.0%) case=3
+2026-03-11 17:03:44,408 | INFO | Predictor: [#########---------------] 4/10 (40.0%) case=4
+2026-03-11 17:03:45,992 | INFO | Predictor: [############------------] 5/10 (50.0%) case=5
+2026-03-11 17:03:46,349 | INFO | Predictor: [##############----------] 6/10 (60.0%) case=6
+2026-03-11 17:03:48,599 | INFO | Predictor: [################--------] 7/10 (70.0%) case=7
+2026-03-11 17:03:50,628 | INFO | Predictor: [###################-----] 8/10 (80.0%) case=8
+2026-03-11 17:03:52,443 | INFO | Predictor: [#####################---] 9/10 (90.0%) case=9
+2026-03-11 17:03:54,819 | INFO | Predictor: [########################] 10/10 (100.0%) case=10
+2026-03-11 17:03:54,819 | INFO | Predictor: completed 10 cases
+2026-03-11 17:03:54,819 | INFO | Stage 1/6 done: generated 10 predictions
+2026-03-11 17:03:54,819 | INFO | Stage 2/6 Scoring predictions
+2026-03-11 17:03:54,819 | INFO | Calculator: start scoring for 10 cases
+2026-03-11 17:04:06,106 | INFO | Calculator: [##----------------------] 1/10 (10.0%) case=1
+2026-03-11 17:04:22,290 | INFO | Calculator: [####--------------------] 2/10 (20.0%) case=2
+2026-03-11 17:04:37,440 | INFO | Calculator: [#######-----------------] 3/10 (30.0%) case=3

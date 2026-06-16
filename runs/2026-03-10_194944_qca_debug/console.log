@@ -1,0 +1,84 @@
+2026-03-10 19:49:44,284 | INFO | Loading dataset
+2026-03-10 19:49:44,285 | INFO | Dataset loaded: 10 rows
+2026-03-10 19:49:44,285 | INFO | Data split strategy=none train=10 valid=10 test=10
+2026-03-10 19:49:44,285 | INFO | Loading prompts
+2026-03-10 19:49:44,286 | INFO | Prompts loaded: target=target_prompt(v0) judge=judge_score_prompt(v0) error=error_summary_prompt(v0) improve=improve_prompt(v0)
+2026-03-10 19:49:44,286 | INFO | Loading models
+2026-03-10 19:49:44,289 | INFO | Initial prompt version saved: v0
+2026-03-10 19:49:44,290 | INFO | Iteration 1/2 [########--------] 1/2 (50.0%)
+2026-03-10 19:49:44,290 | INFO | Stage 1/6 Predicting on 10 validation cases
+2026-03-10 19:49:44,290 | INFO | Predictor: start inference for 10 cases
+2026-03-10 19:49:50,649 | INFO | Predictor: [##----------------------] 1/10 (10.0%) case=1
+2026-03-10 19:49:55,721 | INFO | Predictor: [####--------------------] 2/10 (20.0%) case=2
+2026-03-10 19:50:00,989 | INFO | Predictor: [#######-----------------] 3/10 (30.0%) case=3
+2026-03-10 19:50:05,255 | INFO | Predictor: [#########---------------] 4/10 (40.0%) case=4
+2026-03-10 19:50:09,657 | INFO | Predictor: [############------------] 5/10 (50.0%) case=5
+2026-03-10 19:50:17,228 | INFO | Predictor: [##############----------] 6/10 (60.0%) case=6
+2026-03-10 19:50:21,612 | INFO | Predictor: [################--------] 7/10 (70.0%) case=7
+2026-03-10 19:50:27,776 | INFO | Predictor: [###################-----] 8/10 (80.0%) case=8
+2026-03-10 19:50:33,348 | INFO | Predictor: [#####################---] 9/10 (90.0%) case=9
+2026-03-10 19:50:43,749 | INFO | Predictor: [########################] 10/10 (100.0%) case=10
+2026-03-10 19:50:43,750 | INFO | Predictor: completed 10 cases
+2026-03-10 19:50:43,750 | INFO | Stage 1/6 done: generated 10 predictions
+2026-03-10 19:50:43,750 | INFO | Stage 2/6 Scoring predictions
+2026-03-10 19:50:43,751 | INFO | Calculator: start scoring for 10 cases
+2026-03-10 19:50:58,904 | INFO | Calculator: [##----------------------] 1/10 (10.0%) case=1
+2026-03-10 19:51:12,256 | INFO | Calculator: [####--------------------] 2/10 (20.0%) case=2
+2026-03-10 19:51:29,219 | INFO | Calculator: [#######-----------------] 3/10 (30.0%) case=3
+2026-03-10 19:51:54,509 | INFO | Calculator: [#########---------------] 4/10 (40.0%) case=4
+2026-03-10 19:52:12,121 | INFO | Calculator: [############------------] 5/10 (50.0%) case=5
+2026-03-10 19:52:28,482 | INFO | Calculator: [##############----------] 6/10 (60.0%) case=6
+2026-03-10 19:52:48,370 | INFO | Calculator: [################--------] 7/10 (70.0%) case=7
+2026-03-10 19:53:05,473 | INFO | Calculator: [###################-----] 8/10 (80.0%) case=8
+2026-03-10 19:53:19,091 | INFO | Calculator: [#####################---] 9/10 (90.0%) case=9
+2026-03-10 19:53:33,986 | INFO | Calculator: [########################] 10/10 (100.0%) case=10
+2026-03-10 19:53:33,988 | INFO | Calculator: completed 10 cases
+2026-03-10 19:53:33,988 | INFO | Stage 2/6 done: scored 10 predictions
+2026-03-10 19:53:33,988 | INFO | Metrics avg=79.50 median=100.00 p10=27.00 p90=100.00 pass=0.70
+2026-03-10 19:53:33,989 | INFO | Stage 3/6 Selected 1 low-score cases
+2026-03-10 19:53:33,989 | INFO | Stage 4/6 Summarizing low-score cases
+2026-03-10 19:54:22,110 | INFO | Stage 4/6 done: error summary length=2341 chars
+2026-03-10 19:54:22,112 | INFO | Stage 5/6 Improving target prompt
+2026-03-10 19:54:57,733 | INFO | Stage 5/6 done: improved prompt text length=1002 chars
+2026-03-10 19:54:57,734 | INFO | Stage 6/6 Writing iteration outputs
+2026-03-10 19:54:57,740 | INFO | Stage 6/6 done: iteration artifacts persisted
+2026-03-10 19:54:57,740 | INFO | Accepted improved prompt: new version=v1
+2026-03-10 19:54:57,741 | INFO | Iteration 2/2 [################] 2/2 (100.0%)
+2026-03-10 19:54:57,741 | INFO | Stage 1/6 Predicting on 10 validation cases
+2026-03-10 19:54:57,741 | INFO | Predictor: start inference for 10 cases
+2026-03-10 19:55:03,155 | INFO | Predictor: [##----------------------] 1/10 (10.0%) case=1
+2026-03-10 19:55:09,363 | INFO | Predictor: [####--------------------] 2/10 (20.0%) case=2
+2026-03-10 19:55:14,702 | INFO | Predictor: [#######-----------------] 3/10 (30.0%) case=3
+2026-03-10 19:55:24,019 | INFO | Predictor: [#########---------------] 4/10 (40.0%) case=4
+2026-03-10 19:55:28,423 | INFO | Predictor: [############------------] 5/10 (50.0%) case=5
+2026-03-10 19:55:34,568 | INFO | Predictor: [##############----------] 6/10 (60.0%) case=6
+2026-03-10 19:55:39,773 | INFO | Predictor: [################--------] 7/10 (70.0%) case=7
+2026-03-10 19:55:43,519 | INFO | Predictor: [###################-----] 8/10 (80.0%) case=8
+2026-03-10 19:55:51,362 | INFO | Predictor: [#####################---] 9/10 (90.0%) case=9
+2026-03-10 19:55:55,764 | INFO | Predictor: [########################] 10/10 (100.0%) case=10
+2026-03-10 19:55:55,765 | INFO | Predictor: completed 10 cases
+2026-03-10 19:55:55,765 | INFO | Stage 1/6 done: generated 10 predictions
+2026-03-10 19:55:55,766 | INFO | Stage 2/6 Scoring predictions
+2026-03-10 19:55:55,766 | INFO | Calculator: start scoring for 10 cases
+2026-03-10 19:56:05,632 | INFO | Calculator: [##----------------------] 1/10 (10.0%) case=1
+2026-03-10 19:56:15,815 | INFO | Calculator: [####--------------------] 2/10 (20.0%) case=2
+2026-03-10 19:56:28,327 | INFO | Calculator: [#######-----------------] 3/10 (30.0%) case=3
+2026-03-10 19:56:42,254 | INFO | Calculator: [#########---------------] 4/10 (40.0%) case=4
+2026-03-10 19:56:53,316 | INFO | Calculator: [############------------] 5/10 (50.0%) case=5
+2026-03-10 19:57:01,296 | INFO | Calculator: [##############----------] 6/10 (60.0%) case=6
+2026-03-10 19:57:21,444 | INFO | Calculator: [################--------] 7/10 (70.0%) case=7
+2026-03-10 19:57:29,769 | INFO | Calculator: [###################-----] 8/10 (80.0%) case=8
+2026-03-10 19:57:44,720 | INFO | Calculator: [#####################---] 9/10 (90.0%) case=9
+2026-03-10 19:58:01,472 | INFO | Calculator: [########################] 10/10 (100.0%) case=10
+2026-03-10 19:58:01,474 | INFO | Calculator: completed 10 cases
+2026-03-10 19:58:01,474 | INFO | Stage 2/6 done: scored 10 predictions
+2026-03-10 19:58:01,475 | INFO | Metrics avg=97.00 median=100.00 p10=97.00 p90=100.00 pass=0.90
+2026-03-10 19:58:01,475 | INFO | Stage 3/6 Selected 1 low-score cases
+2026-03-10 19:58:01,475 | INFO | Stage 4/6 Summarizing low-score cases
+2026-03-10 19:58:44,010 | INFO | Stage 4/6 done: error summary length=2360 chars
+2026-03-10 19:58:44,012 | INFO | Stage 5/6 Improving target prompt
+2026-03-10 20:00:09,517 | INFO | Stage 5/6 done: improved prompt text length=2215 chars
+2026-03-10 20:00:09,519 | INFO | Stage 6/6 Writing iteration outputs
+2026-03-10 20:00:09,524 | INFO | Stage 6/6 done: iteration artifacts persisted
+2026-03-10 20:00:09,526 | INFO | Accepted improved prompt: new version=v2
+2026-03-10 20:00:09,527 | INFO | Run completed: best_version=v1 best_iter=1 summary=runs/2026-03-10_194944_qca_debug/summary.md

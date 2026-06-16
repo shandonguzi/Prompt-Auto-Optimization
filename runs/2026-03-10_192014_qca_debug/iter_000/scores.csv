@@ -1,0 +1,11 @@
+id,score,error_type,reasons
+,100.0,correct,Prediction exactly matches the reference answer.
+,100.0,correct,Predicted answer matches the reference answer with only a minor wording difference that does not affect meaning
+,100.0,correct,The prediction is equivalent to the reference answer with a minor wording variation
+,100.0,correct,Prediction matches reference answer with only minor wording differences
+,100.0,correct,Prediction matches the reference answer with minor wording differences
+,100.0,correct,Both prediction and reference answer are empty arrays.
+,100.0,correct,Predicted answer matches the reference with only minor punctuation differences|The content and information are complete and correct
+,100.0,correct,Prediction exactly matches reference answer.
+,100.0,correct,Prediction correctly identifies the intent and includes all required details|Lexical differences do not alter the meaning compared to the reference
+,50.0,incorrect,第二个意图错误：应为酒店预订而不是酒店查询

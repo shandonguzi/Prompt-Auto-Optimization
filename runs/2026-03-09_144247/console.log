@@ -1,0 +1,6 @@
+2026-03-09 14:42:47,380 | INFO | Loading dataset
+2026-03-09 14:42:47,381 | INFO | Loading prompts
+2026-03-09 14:42:47,382 | INFO | Loading models
+2026-03-09 14:42:47,384 | INFO | Iteration 0
+2026-03-09 14:43:18,840 | INFO | Metrics avg=100.00 median=100.00 p10=100.00 p90=100.00 pass=1.00
+2026-03-09 14:43:51,066 | INFO | Reached target score, stopping.

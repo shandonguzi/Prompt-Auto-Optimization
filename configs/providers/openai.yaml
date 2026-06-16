@@ -1,0 +1,11 @@
+base_url: https://yunai.chat
+api_key: app-token
+model: gpt-5
+verify_ssl: false
+trust_env_proxy: true
+timeout_s: 120
+max_retries: 3
+retry_backoff_s: 2.0
+default_gen:
+  temperature: 0.2
+  max_tokens: 8196

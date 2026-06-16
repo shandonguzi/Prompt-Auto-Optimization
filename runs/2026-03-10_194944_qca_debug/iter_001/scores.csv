@@ -1,0 +1,11 @@
+id,score,error_type,reasons
+,100.0,correct,与参考答案一致|意图信息完整且准确|范围与格式均符合要求
+,100.0,correct,意图识别准确，属于酒店查询|关键信息完整：今晚、杭州西湖附近、价格500以内、四星级|与参考答案语义一致，仅表述差异|输出为合法JSON
+,100.0,correct,语义与参考一致，均为查询后天早上8点前到广州的高铁班次|关键信息完整且无捏造|JSON格式合法且字段正确
+,100.0,correct,意图识别准确且属于出行旅行服务|改写与参考答案等价，信息完整无遗漏|JSON结构与字段正确，无多余内容
+,100.0,correct,预测与参考答案完全一致|正确排除不属于出行旅行服务的天气查询|输出格式合法且只包含相关意图
+,100.0,correct,用户请求餐饮推荐，不在出行旅行服务范围内，预测正确返回空列表
+,100.0,correct,正确利用上下文补全日期与城市（下周二、南京）|意图范围准确（酒店预订）|关键信息完整：新街口附近、晚上、预算600|预算约束表述合理（600元以内），未捏造信息|JSON格式合法可解析
+,100.0,correct,"Prediction matches reference exactly|Travel intent correctly extracted (train schedule)|Non-travel request about exhibitions correctly ignored|Context (Saturday, Beijing to Shanghai) correctly applied"
+,100.0,correct,技能类别正确，属于打车服务|意图改写准确，涵盖时间、目的地与5座要求|未捏造上下文不存在的信息|JSON 格式合法可解析
+,70.0,partial,"机票预订意图改写正确|酒店意图将""订""误写为""查询""|酒店意图缺少日期""下个月10号""的约束|正确忽略了""美食榜""等非出行旅行服务意图"

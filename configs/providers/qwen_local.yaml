@@ -1,0 +1,10 @@
+base_url: http://localhost:11434
+model_name: qwen2.5:7b
+trust_env_proxy: false
+verify_ssl: true
+timeout_s: 120
+max_retries: 3
+retry_backoff_s: 2.0
+default_gen:
+  temperature: 0.2
+  max_tokens: 8196

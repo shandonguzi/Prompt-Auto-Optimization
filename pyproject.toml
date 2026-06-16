@@ -1,0 +1,17 @@
+[project]
+name = "autoprompt_opt"
+version = "0.1.0"
+description = "Prompt auto-optimization framework"
+requires-python = ">=3.10"
+dependencies = [
+  "pyyaml>=6.0",
+  "pandas>=2.0",
+  "openpyxl>=3.1",
+]
+
+[project.scripts]
+autoprompt-opt = "autoprompt_opt.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"

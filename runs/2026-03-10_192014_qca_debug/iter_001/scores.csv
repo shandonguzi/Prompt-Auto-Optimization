@@ -1,0 +1,11 @@
+id,score,error_type,reasons
+,100.0,correct,"Prediction matches reference answer in covering the key details: booking intent, travel time, departure and arrival, travel class."
+,80.0,format,意图识别和内容改写与参考答案基本一致|未返回合法JSON格式，格式不符合要求
+,100.0,correct,The extracted intent is a query regarding high-speed rail to Guangzhou.|The slight wording difference ('到达' vs '到') does not affect the intended meaning.
+,70.0,format,内容表达正确，但未按要求返回合法 JSON 格式|输出缺少预期的结构和键（例如 'skill_set' 和 'context'）
+,40.0,incorrect,预测结果包含额外的天气查询意图，该意图不属于出行旅行服务范围|机票预订部分的细节（如具体日期推断）与参考答案不完全一致
+,100.0,correct,Prediction correctly identifies that the request is not within the travel service scope|The provided answer matches the reference intent of returning an empty output for non-travel queries
+,0.0,format,invalid_json
+,60.0,partial,"High-speed train query intent is correctly identified|Extra non-travel service intent (exhibition recommendation) is included, which deviates from the requirement to only extract travel-related intentions"
+,100.0,correct,Prediction captures the intent to call a car to go to Pudong Airport in the morning with a 5-seat vehicle which is semantically equivalent to the reference answer.
+,80.0,partial,预测正确提取了预订机票和酒店的意图，与参考答案一致|额外生成了“美食查询”意图，不属于出行旅行服务范围或参考答案要求

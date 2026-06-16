@@ -1,0 +1,45 @@
+run:
+  max_iters: 2
+  seed: 42
+  output_dir: runs
+  log_level: INFO
+  target_score: 100
+  min_delta: 1.0
+  patience: 1
+data:
+  path: data/samples/travel_qca_10.csv
+  format: csv
+  sheet_name: null
+  split_strategy: none
+  append_context: true
+  user_prompt_template: "# \u5F53\u524D\u8F6E\u6B21\u7528\u6237\u8F93\u5165\n{{Q}}\n"
+prompts:
+  target: prompts/target_prompt.md
+  judge: prompts/judge_score_prompt.md
+  error_summary: prompts/error_summary_prompt.md
+  improve: prompts/improve_prompt.md
+models:
+  predictor:
+    provider: openai_compat
+    config: configs/providers/qwen.yaml
+  judge:
+    provider: openai_compat
+    config: configs/providers/openai.yaml
+  summarizer:
+    provider: openai_compat
+    config: configs/providers/openai.yaml
+  improver:
+    provider: openai_compat
+    config: configs/providers/openai.yaml
+selection:
+  bottom_p: 0.3
+  min_score_threshold: 70
+  k: null
+judge:
+  score_min: 0
+  score_max: 100
+  pass_score: 80
+  retry_times: 2
+rate_limit:
+  qps: 2
+  max_concurrency: 4
